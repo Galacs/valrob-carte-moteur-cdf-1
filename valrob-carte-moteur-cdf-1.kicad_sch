@@ -7,7 +7,7 @@
 	(title_block
 		(title "Carte moteur CDF 1")
 		(date "2025-11-23")
-		(rev "01")
+		(rev "02")
 		(company "Valrobotik")
 	)
 	(lib_symbols

@@ -10,7 +10,7 @@
 	(title_block
 		(title "Carte moteur CDF 1")
 		(date "2025-11-23")
-		(rev "01")
+		(rev "02")
 		(company "Valrobotik")
 	)
 	(layers
@@ -26296,7 +26296,7 @@
 			(justify right bottom mirror)
 		)
 	)
-	(gr_text "Rev 01"
+	(gr_text "Rev 02"
 		(at 94 124.5 0)
 		(layer "B.SilkS")
 		(uuid "5de78b05-b254-4b92-87ec-5da55ca1c6ce")
