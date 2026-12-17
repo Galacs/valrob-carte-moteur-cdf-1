@@ -10,11 +10,13 @@ ESP32-S3-WROOM-1 Dual 5A DC motor driver
 
 ## Top preview
 
-<img width="1200" height="862" alt="image" src="https://github.com/user-attachments/assets/27f2a84d-6f07-439a-bb90-7d793cd7008b" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1265" height="877" alt="image" src="https://github.com/user-attachments/assets/d0d60c93-953b-4dd5-942c-bee78712aa43" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
 
 ## Pin definitions
 
