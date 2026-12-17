@@ -1,5 +1,7 @@
 # Carte moteur CDF 1
 
+*Rev 1: 2025-11-23 - 2025-11-24 | Rev 2: 2025-11-24 - 2026-01-21*
+
 ESP32-S3-WROOM-1 Dual 5A DC motor driver
 
 ## IC List
@@ -7,6 +9,14 @@ ESP32-S3-WROOM-1 Dual 5A DC motor driver
 - ESP32-S3-WROOM-1 (Main MCU Module)
 - AP2112K (MCU 3v3 LDO)
 - DRV8874 (Integrated FETs H-bridge)
+
+## Related repositories
+
+- [Valrobotik/k-r1bou_moteur_ctrl](https://github.com/Valrobotik/k-r1bou_moteur_ctrl) (firmware for this board)
+- [Galacs/valrob-carte-actionneurs-cdf-1](https://github.com/Galacs/valrob-carte-actionneurs-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-alim-cdf-1](https://github.com/Galacs/valrob-carte-alim-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-ihm-cdf-1](https://github.com/Galacs/valrob-carte-ihm-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-pami-cdf-1](https://github.com/Galacs/valrob-pami-cdf-1) (related 2026 CDF board)
 
 ## Top preview
 
